@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeler - BİRSEN</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💻</text></svg>">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Dark Mode Toggle -->
+    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Tema Değiştir">
+        <span class="sun-icon">☀️</span>
+        <span class="moon-icon">🌙</span>
+    </button>
+
+    <!-- Üst Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">💼</span>
+                <span class="logo-text">BİRSEN BEYZA YILDIRIM</span>
+            </div>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">🏠 Ana Sayfa</a></li>
+                <li><a href="hakkimda.html">👤 Hakkımda</a></li>
+                <li><a href="projeler.html" class="active">💻 Projeler</a></li>
+                <li><a href="iletisim.html">📧 İletişim</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Ana İçerik -->
+    <main class="main-content">
+        <section class="page-header-alt">
+            <div class="container">
+                <h1 class="page-title">Projelerim</h1>
+                <p class="page-subtitle">Geliştirdiğim öne çıkan projeler ve çalışmalar</p>
+            </div>
+        </section>
+
+        <!-- Filtre Bölümü -->
+        <section class="filter-section">
+            <div class="container">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" onclick="filterProjects('all')">Tümü</button>
+                    <button class="filter-btn" onclick="filterProjects('web')">Web</button>
+                    <button class="filter-btn" onclick="filterProjects('mobile')">Mobil</button>
+                    <button class="filter-btn" onclick="filterProjects('ai')">AI/ML</button>
+                </div>
+                <div class="search-box">
+                    <input type="text" placeholder="Proje ara..." id="projectSearch" oninput="searchProjects()">
+                    <span class="search-icon">🔍</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projeler Grid -->
+        <section class="projects-section-modern">
+            <div class="container">
+                <div class="projects-grid-modern" id="projectsGrid">
+                    <!-- Proje 1 -->
+                    <div class="project-card-modern" data-category="web">
+                        <div class="project-image-modern">
+                            <div class="image-placeholder-modern">
+                                <span>🛒</span>
+                            </div>
+                            <div class="project-overlay">
+                                <button class="preview-btn" onclick="openProjectModal(0)">👁️ Önizle</button>
+                            </div>
+                        </div>
+                        <div class="project-badge">Yeni</div>
+                        <div class="project-content-modern">
+                            <div class="project-meta">
+                                <span class="project-category">Web Geliştirme</span>
+                                <span class="project-date">Aralık 2024</span>
+                            </div>
+                            <h3>E-Ticaret Platformu</h3>
+                            <p>Modern ve kullanıcı dostu tam kapsamlı e-ticaret sistemi. Ürün yönetimi, sepet işlemleri, ödeme entegrasyonu ve admin paneli içerir.</p>
+                            <div class="project-tags-modern">
+                                <span class="tag-modern">React</span>
+                                <span class="tag-modern">Node.js</span>
+                                <span class="tag-modern">MongoDB</span>
+                                <span class="tag-modern">Stripe</span>
+                            </div>
+                            <div class="project-stats">
+                                <div class="stat">
+                                    <span class="stat-icon">⭐</span>
+                                    <span>4.8</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-icon">👁️</span>
+                                    <span>1.2k</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-icon">💬</span>
+                                    <span>45</span>
+                                </div>
+                            </div>
+                            <div class="project-actions">
+                                <a href="#" class="btn-project-primary">Demo</a>
+                                <a href="#" class="btn-project-secondary">GitHub</a>
+                                <button class="btn-project-icon" onclick="likeProject(0)">
+                                    <span id="like-0">❤️</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Proje 2 -->
+                    <div class="project-card-modern" data-category="web">
+                        <div class="project-image-modern">
+                            <div class="image-placeholder-modern">
+                                <span>🌤️</span>
+                            </div>
+                            <div class="project-overlay">
+                                <button class="preview-btn" onclick="openProjectModal(1)">👁️ Önizle</button>
+                            </div>
+                        </div>
+                        <div class="project-content-modern">
+                            <div class="project-meta">
+                                <span class="project-category">API Entegrasyonu</span>
+                                <span class="project-date">Kasım 2024</span>
+                            </div>
+                            <h3>Hava Durumu Dashboard</h3>
+                            <p>Gerçek zamanlı hava durumu verileri gösteren interaktif dashboard. Çoklu şehir desteği, 7 günlük tahmin, hava durumu haritaları ve bildirimler.</p>
+                            <div class="project-tags-modern">
+                                <span class="tag-modern">JavaScript</span>
+                                <span class="tag-modern">API</span>
+                                <span class="tag-modern">Chart.js</span>
+                                <span class="tag-modern">CSS3</span>
+                            </div>
+                            <div class="project-stats">
+                                <div class="stat">
+                                    <span class="stat-icon">⭐</span>
+                                    <span>4.6</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-icon">👁️</span>
+                                    <span>890</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-icon">💬</span>
+                                    <span>32</span>
+                                </div>
+                            </div>
+                            <div class="project-actions">
+                                <a href="#" class="btn-project-primary">Demo</a>
+                                <a href="#" class="btn-project-secondary">GitHub</a>
+                                <button class="btn-project-icon" onclick="likeProject(1)">
+                                    <span id="like-1">❤️</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Proje 3 -->
+                    <div class="project-card-modern" data-category="web">
+                        <div class="project-image-modern">
+                            <div class="image-placeholder-modern">
+                                <span>✅</span>
+                            </div>
+                            <div class="project-overlay">
+                                <button class="preview-btn" onclick="openProjectModal(2)">👁️ Önizle</button>
+                            </div>
+                        </div>
+                        <div class="project-badge badge-popular">Popüler</div>
+                        <div class="project-content-modern">
+                            <div class="project-meta">
+                                <span class="project-category">Üretkenlik</span>
+                                <span class="project-date">Ekim 2024</span>
+                            </div>
+                            <h3>Görev Yönetim Sistemi</h3>
+                            <p>Kapsamlı görev takip ve yönetim uygulaması. Drag & drop, kategoriler, öncelikler, son tarihler ve ekip iş birliği özellikleri.</p>
+                            <div class="project-tags-modern">
+                                <span class="tag-modern">React</span>
+                                <span class="tag-modern">Redux</span>
+                                <span class="tag-modern">Firebase</span>
+                                <span class="tag-modern">Material-UI</span>
+                            </div>
+                            <div class="project-stats">
+                                <div class="stat">
+                                    <span class="stat-icon">⭐</span>
+                                    <span>4.9</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-icon">👁️</span>
+                                    <span>2.1k</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-icon">💬</span>
+                                    <span>67</span>
+                                </div>
+                            </div>
+                            <div class="project-actions">
+                                <a href="#" class="btn-project-primary">Demo</a>
+                                <a href="#" class="btn-project-secondary">GitHub</a>
+                                <button class="btn-project-icon" onclick="likeProject(2)">
+                                    <span id="like-2">❤️</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Proje 4 -->
+                    <div class="project-card-modern" data-category="mobile">
+                        <div class="project-image-modern">
+                            <div class="image-placeholder-modern">
+                                <span>📱</span>
+                            </div>
+                            <div class="project-overlay">
+                                <button class="preview-btn" onclick="openProjectModal(3)">👁️ Önizle</button>
+                            </div>
+                        </div>
+                        <div class="project-content-modern">
+                            <div class="project-meta">
+                                <span class="project-category">Mobil Uygulama</span>
+                                <span class="project-date">Eylül 2024</span>
+                            </div>
+                            <h3>Fitness Takip Uygulaması</h3>
+                            <p>Egzersiz ve beslenme takibi için mobil uygulama. Antrenman planları, kalori hesaplama ve ilerleme grafikleri.</p>
+                            <div class="project-tags-modern">
+                                <span class="tag-modern">React Native</span>
+                                <span class="tag-modern">Expo</span>
+                                <span class="tag-modern">SQLite</span>
+                            </div>
+                            <div class="project-stats">
+                                <div class="stat">
+                                    <span class="stat-icon">⭐</span>
+                                    <span>4.7</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-icon">👁️</span>
+                                    <span>650</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-icon">💬</span>
+                                    <span>28</span>
+                                </div>
+                            </div>
+                            <div class="project-actions">
+                                <a href="#" class="btn-project-primary">Demo</a>
+                                <a href="#" class="btn-project-secondary">GitHub</a>
+                                <button class="btn-project-icon" onclick="likeProject(3)">
+                                    <span id="like-3">❤️</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Proje 5 -->
+                    <div class="project-card-modern" data-category="ai">
+                        <div class="project-image-modern">
+                            <div class="image-placeholder-modern">
+                                <span>🤖</span>
+                            </div>
+                            <div class="project-overlay">
+                                <button class="preview-btn" onclick="openProjectModal(4)">👁️ Önizle</button>
+                            </div>
+                        </div>
+                        <div class="project-badge badge-hot">🔥 Trend</div>
+                        <div class="project-content-modern">
+                            <div class="project-meta">
+                                <span class="project-category">Yapay Zeka</span>
+                                <span class="project-date">Ağustos 2024</span>
+                            </div>
+                            <h3>Chatbot AI Asistan</h3>
+                            <p>Doğal dil işleme ile çalışan akıllı sohbet robotu. Çoklu dil desteği ve öğrenme yeteneği.</p>
+                            <div class="project-tags-modern">
+                                <span class="tag-modern">Python</span>
+                                <span class="tag-modern">TensorFlow</span>
+                                <span class="tag-modern">NLP</span>
+                                <span class="tag-modern">Flask</span>
+                            </div>
+                            <div class="project-stats">
+                                <div class="stat">
+                                    <span class="stat-icon">⭐</span>
+                                    <span>4.8</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-icon">👁️</span>
+                                    <span>1.5k</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-icon">💬</span>
+                                    <span>52</span>
+                                </div>
+                            </div>
+                            <div class="project-actions">
+                                <a href="#" class="btn-project-primary">Demo</a>
+                                <a href="#" class="btn-project-secondary">GitHub</a>
+                                <button class="btn-project-icon" onclick="likeProject(4)">
+                                    <span id="like-4">❤️</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Proje 6 -->
+                    <div class="project-card-modern" data-category="web">
+                        <div class="project-image-modern">
+                            <div class="image-placeholder-modern">
+                                <span>🎨</span>
+                            </div>
+                            <div class="project-overlay">
+                                <button class="preview-btn" onclick="openProjectModal(5)">👁️ Önizle</button>
+                            </div>
+                        </div>
+                        <div class="project-content-modern">
+                            <div class="project-meta">
+                                <span class="project-category">Portfolyo</span>
+                                <span class="project-date">Temmuz 2024</span>
+                            </div>
+                            <h3>Portfolyo Web Sitesi</h3>
+                            <p>Modern ve interaktif kişisel portfolyo sitesi. Dark mode, animasyonlar ve responsive tasarım.</p>
+                            <div class="project-tags-modern">
+                                <span class="tag-modern">HTML</span>
+                                <span class="tag-modern">CSS</span>
+                                <span class="tag-modern">JavaScript</span>
+                            </div>
+                            <div class="project-stats">
+                                <div class="stat">
+                                    <span class="stat-icon">⭐</span>
+                                    <span>5.0</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-icon">👁️</span>
+                                    <span>980</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="stat-icon">💬</span>
+                                    <span>38</span>
+                                </div>
+                            </div>
+                            <div class="project-actions">
+                                <a href="#" class="btn-project-primary">Demo</a>
+                                <a href="#" class="btn-project-secondary">GitHub</a>
+                                <button class="btn-project-icon" onclick="likeProject(5)">
+                                    <span id="like-5">❤️</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sonuç Bulunamadı -->
+                <div class="no-results" id="noResults" style="display: none;">
+                    <div class="no-results-icon">🔍</div>
+                    <h3>Sonuç Bulunamadı</h3>
+                    <p>Arama kriterlerinize uygun proje bulunamadı.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Proje Modal -->
+        <div class="project-modal" id="projectModal" onclick="closeProjectModal()">
+            <div class="modal-content" onclick="event.stopPropagation()">
+                <button class="modal-close" onclick="closeProjectModal()">×</button>
+                <div class="modal-image">
+                    <div class="image-placeholder-modal" id="modalImage"></div>
+                </div>
+                <div class="modal-info">
+                    <h2 id="modalTitle"></h2>
+                    <p id="modalDescription"></p>
+                    <div id="modalTags"></div>
+                    <div class="modal-actions">
+                        <a href="#" class="btn-modal-primary">Projeyi Görüntüle</a>
+                        <a href="#" class="btn-modal-secondary">GitHub'da Aç</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Alt Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>🚀 Portfolyo</h3>
+                <p>Modern web teknolojileri ile geliştirilmiş profesyonel portfolyo sitesi.</p>
+                <div class="footer-social">
+                    <a href="#" class="social-icon">💼</a>
+                    <a href="#" class="social-icon">📱</a>
+                    <a href="#" class="social-icon">🐦</a>
+                    <a href="#" class="social-icon">📷</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Hızlı Bağlantılar</h3>
+                <ul>
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="hakkimda.html">Hakkımda</a></li>
+                    <li><a href="projeler.html">Projeler</a></li>
+                    <li><a href="iletisim.html">İletişim</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>İletişim</h3>
+                <p>📧 info4972@portfolyo.com</p>
+                <p>📱 +90 555 123 49 72</p>
+                <p>📍 Batman, Türkiye</p>
+            </div>
+            <div class="footer-section">
+                <h3>Bülten</h3>
+                <p>Yeniliklerden haberdar olun</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Email adresiniz" id="newsletterEmail">
+                    <button onclick="subscribeNewsletter()">Abone Ol</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 BİRSEN. Tüm hakları saklıdır.</p>
+            <p>❤️ ile yapıldı</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

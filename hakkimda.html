@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hakkımda - BİRSEN</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👤</text></svg>">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Dark Mode Toggle -->
+    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Tema Değiştir">
+        <span class="sun-icon">☀️</span>
+        <span class="moon-icon">🌙</span>
+    </button>
+
+    <!-- Üst Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">💼</span>
+                <span class="logo-text">BİRSEN BEYZA YILDIRIM</span>
+            </div>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">🏠 Ana Sayfa</a></li>
+                <li><a href="hakkimda.html" class="active">👤 Hakkımda</a></li>
+                <li><a href="projeler.html">💻 Projeler</a></li>
+                <li><a href="iletisim.html">📧 İletişim</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Ana İçerik -->
+    <main class="main-content">
+        <section class="page-header-alt">
+            <div class="container">
+                <h1 class="page-title">Hakkımda</h1>
+                <p class="page-subtitle">Kim olduğumu ve neler yaptığımı keşfedin</p>
+            </div>
+        </section>
+
+        <!-- Profil Bölümü -->
+        <section class="profile-section">
+            <div class="container">
+                <div class="profile-grid">
+                    <div class="profile-image-wrapper">
+                        <div class="profile-image">
+                            <div class="image-placeholder">
+                                <span>👨‍💻</span>
+                            </div>
+                        </div>
+                        <div class="profile-status">
+                            <span class="status-dot"></span>
+                            <span>Müsait</span>
+                        </div>
+                    </div>
+                    <div class="profile-content">
+                        <h2 class="profile-title">Merhaba! Ben Bir Bilgisayar Mühendisliği Öğrencisiyim</h2>
+                        <p class="profile-text">
+                            Bilgisayar Mühendisliği bölümünde <strong>2. sınıf öğrencisiyim</strong> ve teknoloji 
+                            dünyasına olan tutkum her geçen gün artıyor. Web geliştirme, yazılım mühendisliği ve 
+                            yapay zeka alanlarında kendimi sürekli geliştiriyor, yeni teknolojileri öğrenmeye 
+                            ve projeler geliştirmeye devam ediyorum.
+                        </p>
+                        <p class="profile-text">
+                            Modern web teknolojileri, algoritma tasarımı ve problem çözme konularında deneyim 
+                            kazanıyorum. Öğrendiğim her yeni teknoloji ve kavramı gerçek projelerde uygulayarak 
+                            pratik becerilerimi geliştiriyorum.
+                        </p>
+                        
+                        <div class="profile-stats">
+                            <div class="stat-item">
+                                <div class="stat-value">2</div>
+                                <div class="stat-desc">Yıllık Deneyim</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value">15+</div>
+                                <div class="stat-desc">Tamamlanan Proje</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value">10+</div>
+                                <div class="stat-desc">Teknoloji</div>
+                            </div>
+                        </div>
+
+                        <div class="profile-buttons">
+                            <a href="projeler.html" class="btn-profile-primary">Projelerimi İncele</a>
+                            <a href="iletisim.html" class="btn-profile-secondary">İletişime Geç</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bilgi Kutuları -->
+                <div class="info-cards">
+                    <div class="info-card">
+                        <div class="info-icon">🎓</div>
+                        <h3>Eğitim</h3>
+                        <p><strong>Bilgisayar Mühendisliği</strong></p>
+                        <p>2. Sınıf Öğrencisi</p>
+                        <p class="info-date">2023 - Devam Ediyor</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">💡</div>
+                        <h3>İlgi Alanları</h3>
+                        <p>• Web Geliştirme</p>
+                        <p>• Yazılım Mühendisliği</p>
+                        <p>• Yapay Zeka & ML</p>
+                        <p>• Algoritma Tasarımı</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">🎯</div>
+                        <h3>Hedeflerim</h3>
+                        <p>• Full-Stack Developer</p>
+                        <p>• Açık Kaynak Katkıları</p>
+                        <p>• Kendi Startup'ım</p>
+                        <p>• Sürekli Öğrenme</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Beceriler Bölümü -->
+        <section class="skills-section-detailed">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Teknik Beceriler</h2>
+                    <p>Deneyim sahibi olduğum teknolojiler ve araçlar</p>
+                </div>
+
+                <!-- Beceri Kategorileri Tabları -->
+                <div class="skills-tabs">
+                    <button class="tab-btn active" onclick="switchTab(0)">Frontend</button>
+                    <button class="tab-btn" onclick="switchTab(1)">Backend</button>
+                    <button class="tab-btn" onclick="switchTab(2)">Araçlar</button>
+                    <button class="tab-btn" onclick="switchTab(3)">Diğer</button>
+                </div>
+
+                <!-- Tab İçerikleri -->
+                <div class="skills-tab-content">
+                    <!-- Frontend Tab -->
+                    <div class="tab-panel active">
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">HTML5</span>
+                                    <span class="skill-percent">95%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" data-width="95"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">CSS3 / Sass</span>
+                                    <span class="skill-percent">90%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" data-width="90"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">JavaScript</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" data-width="85"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">React</span>
+                                    <span class="skill-percent">75%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" data-width="75"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Backend Tab -->
+                    <div class="tab-panel">
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Python</span>
+                                    <span class="skill-percent">88%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" data-width="88"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Java</span>
+                                    <span class="skill-percent">82%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" data-width="82"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Node.js</span>
+                                    <span class="skill-percent">70%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" data-width="70"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">SQL</span>
+                                    <span class="skill-percent">78%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" data-width="78"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Araçlar Tab -->
+                    <div class="tab-panel">
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Git & GitHub</span>
+                                    <span class="skill-percent">90%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" data-width="90"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">VS Code</span>
+                                    <span class="skill-percent">95%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" data-width="95"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Figma</span>
+                                    <span class="skill-percent">75%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" data-width="75"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Docker</span>
+                                    <span class="skill-percent">65%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" data-width="65"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Diğer Tab -->
+                    <div class="tab-panel">
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Problem Solving</span>
+                                    <span class="skill-percent">92%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" data-width="92"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Takım Çalışması</span>
+                                    <span class="skill-percent">88%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" data-width="88"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">Agile / Scrum</span>
+                                    <span class="skill-percent">70%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" data-width="70"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-header">
+                                    <span class="skill-name">UI/UX Design</span>
+                                    <span class="skill-percent">72%</span>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-fill" data-width="72"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hobiler & İlgi Alanları -->
+        <section class="hobbies-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Hobiler & İlgi Alanları</h2>
+                    <p>Kod dışında neler yapıyorum</p>
+                </div>
+                <div class="hobbies-grid">
+                    <div class="hobby-card">
+                        <div class="hobby-icon">📚</div>
+                        <h3>Okuma</h3>
+                        <p>Teknoloji ve kişisel gelişim kitapları</p>
+                    </div>
+                    <div class="hobby-card">
+                        <div class="hobby-icon">🎮</div>
+                        <h3>Oyun</h3>
+                        <p>Strateji ve bulmaca oyunları</p>
+                    </div>
+                    <div class="hobby-card">
+                        <div class="hobby-icon">🎵</div>
+                        <h3>Müzik</h3>
+                        <p>Kod yazarken müzik dinleme</p>
+                    </div>
+                    <div class="hobby-card">
+                        <div class="hobby-icon">✈️</div>
+                        <h3>Seyahat</h3>
+                        <p>Yeni yerler keşfetme</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Alt Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>🚀 Portfolyo</h3>
+                <p>Modern web teknolojileri ile geliştirilmiş profesyonel portfolyo sitesi.</p>
+                <div class="footer-social">
+                    <a href="#" class="social-icon">💼</a>
+                    <a href="#" class="social-icon">📱</a>
+                    <a href="#" class="social-icon">🐦</a>
+                    <a href="#" class="social-icon">📷</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Hızlı Bağlantılar</h3>
+                <ul>
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="hakkimda.html">Hakkımda</a></li>
+                    <li><a href="projeler.html">Projeler</a></li>
+                    <li><a href="iletisim.html">İletişim</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>İletişim</h3>
+                <p>📧 info4972@portfolyo.com</p>
+                <p>📱 +90 555 123 49 72</p>
+                <p>📍 Batman, Türkiye</p>
+            </div>
+            <div class="footer-section">
+                <h3>Bülten</h3>
+                <p>Yeniliklerden haberdar olun</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Email adresiniz" id="newsletterEmail">
+                    <button onclick="subscribeNewsletter()">Abone Ol</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 BİRSEN. Tüm hakları saklıdır.</p>
+            <p>❤️ ile yapıldı</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

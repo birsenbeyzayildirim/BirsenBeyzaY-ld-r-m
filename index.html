@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ana Sayfa - BİRSEN</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏠</text></svg>">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Dark Mode Toggle -->
+    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Tema Değiştir">
+        <span class="sun-icon">☀️</span>
+        <span class="moon-icon">🌙</span>
+    </button>
+
+    <!-- Üst Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">💼</span>
+                <span class="logo-text">BİRSEN BEYZA YILDIRIM</span>
+            </div>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="active">🏠 Ana Sayfa</a></li>
+                <li><a href="hakkimda.html">👤 Hakkımda</a></li>
+                <li><a href="projeler.html">💻 Projeler</a></li>
+                <li><a href="iletisim.html">📧 İletişim</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Ana İçerik -->
+    <main class="main-content">
+        <!-- Hero Bölümü -->
+        <section class="hero">
+            <div class="hero-particles"></div>
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title typing-effect">Hoş Geldiniz</h1>
+                    <p class="hero-subtitle">Modern ve İnteraktif Portfolyo Deneyimi</p>
+                    <p class="hero-description">
+                        Bu web sitesi, en yeni web teknolojileri ve tasarım prensipleri kullanılarak geliştirilmiştir. 
+                        Dark mode, animasyonlar ve interaktif özelliklerle donatılmıştır.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="projeler.html" class="btn-hero-primary">Projelerime Göz At</a>
+                        <a href="iletisim.html" class="btn-hero-secondary">İletişime Geç</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="floating-card">
+                        <div class="card-icon">🚀</div>
+                        <h3>Yenilikçi</h3>
+                        <p>Modern Teknolojiler</p>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator" onclick="scrollToNext()">
+                <span>Aşağı Kaydır</span>
+                <div class="mouse"></div>
+            </div>
+        </section>
+
+        <!-- İstatistikler -->
+        <section class="stats-section">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">📊</div>
+                        <div class="stat-number" data-target="50">0</div>
+                        <div class="stat-label">Tamamlanan Proje</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">⭐</div>
+                        <div class="stat-number" data-target="100">0</div>
+                        <div class="stat-label">Mutlu Müşteri</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">🏆</div>
+                        <div class="stat-number" data-target="25">0</div>
+                        <div class="stat-label">Kazanılan Ödül</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">☕</div>
+                        <div class="stat-number" data-target="1000">0</div>
+                        <div class="stat-label">Kahve Tüketimi</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Teknolojiler -->
+        <section class="tech-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Kullanılan Teknolojiler</h2>
+                    <p>Bu site ile ilgili teknik detaylar</p>
+                </div>
+                <div class="tech-grid">
+                    <div class="tech-card" data-tech="html">
+                        <div class="tech-icon-wrapper">
+                            <div class="tech-icon">🌐</div>
+                        </div>
+                        <h3>HTML5</h3>
+                        <p>Semantik HTML5 yapısı ile SEO uyumlu ve erişilebilir içerik</p>
+                        <div class="tech-progress">
+                            <div class="progress-bar" data-progress="95"></div>
+                        </div>
+                        <span class="progress-label">95%</span>
+                    </div>
+                    <div class="tech-card" data-tech="css">
+                        <div class="tech-icon-wrapper">
+                            <div class="tech-icon">🎨</div>
+                        </div>
+                        <h3>CSS3</h3>
+                        <p>Modern CSS özellikleri, Grid, Flexbox ve animasyonlar</p>
+                        <div class="tech-progress">
+                            <div class="progress-bar" data-progress="90"></div>
+                        </div>
+                        <span class="progress-label">90%</span>
+                    </div>
+                    <div class="tech-card" data-tech="js">
+                        <div class="tech-icon-wrapper">
+                            <div class="tech-icon">⚡</div>
+                        </div>
+                        <h3>JavaScript</h3>
+                        <p>Vanilla JS ile interaktif özellikler ve dinamik içerik</p>
+                        <div class="tech-progress">
+                            <div class="progress-bar" data-progress="85"></div>
+                        </div>
+                        <span class="progress-label">85%</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Özellikler -->
+        <section class="features-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Öne Çıkan Özellikler</h2>
+                    <p>Bu sitenin sunduğu benzersiz özellikler</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <div class="feature-icon">🌓</div>
+                        <h3>Dark Mode</h3>
+                        <p>Gözlerinizi yormayan karanlık tema desteği</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">📱</div>
+                        <h3>Responsive</h3>
+                        <p>Tüm cihazlarda mükemmel görünüm</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🎭</div>
+                        <h3>Animasyonlar</h3>
+                        <p>Akıcı ve profesyonel animasyon efektleri</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">⚡</div>
+                        <h3>Hızlı Yükleme</h3>
+                        <p>Optimize edilmiş performans</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🎨</div>
+                        <h3>Modern Tasarım</h3>
+                        <p>2024 tasarım trendleri</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🔒</div>
+                        <h3>Güvenli</h3>
+                        <p>Modern güvenlik standartları</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Zaman Çizelgesi -->
+        <section class="timeline-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Gelişim Süreci</h2>
+                    <p>Sitenin oluşturulma aşamaları</p>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Planlama</h3>
+                            <p>Proje hedeflerinin belirlenmesi ve tasarım konseptinin oluşturulması</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Tasarım</h3>
+                            <p>UI/UX tasarımı, renk paleti ve tipografi seçimi</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Geliştirme</h3>
+                            <p>HTML, CSS ve JavaScript ile kodlama süreci</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Test & Yayın</h3>
+                            <p>Kapsamlı testler ve canlıya alma</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Alt Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>🚀 Portfolyo</h3>
+                <p>Modern web teknolojileri ile geliştirilmiş profesyonel portfolyo sitesi.</p>
+                <div class="footer-social">
+                    <a href="#" class="social-icon">💼</a>
+                    <a href="#" class="social-icon">📱</a>
+                    <a href="#" class="social-icon">🐦</a>
+                    <a href="#" class="social-icon">📷</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Hızlı Bağlantılar</h3>
+                <ul>
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="hakkimda.html">Hakkımda</a></li>
+                    <li><a href="projeler.html">Projeler</a></li>
+                    <li><a href="iletisim.html">İletişim</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>İletişim</h3>
+                <p>📧 info4972@portfolyo.com</p>
+                <p>📱 +90 555 123 49 72</p>
+                <p>📍 Batman, Türkiye</p>
+            </div>
+            <div class="footer-section">
+                <h3>Bülten</h3>
+                <p>Yeniliklerden haberdar olun</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Email adresiniz" id="newsletterEmail">
+                    <button onclick="subscribeNewsletter()">Abone Ol</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 BİRSEN. Tüm hakları saklıdır.</p>
+            <p>❤️ ile yapıldı</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

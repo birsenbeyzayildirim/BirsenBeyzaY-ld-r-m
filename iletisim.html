@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim - Modern Portfolyo</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📧</text></svg>">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Dark Mode Toggle -->
+    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Tema Değiştir">
+        <span class="sun-icon">☀️</span>
+        <span class="moon-icon">🌙</span>
+    </button>
+
+    <!-- Üst Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">💼</span>
+                <span class="logo-text">Portfolyo</span>
+            </div>
+            <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">🏠 Ana Sayfa</a></li>
+                <li><a href="hakkimda.html">👤 Hakkımda</a></li>
+                <li><a href="projeler.html">💻 Projeler</a></li>
+                <li><a href="iletisim.html" class="active">📧 İletişim</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Ana İçerik -->
+    <main class="main-content">
+        <section class="page-header-alt">
+            <div class="container">
+                <h1 class="page-title">İletişime Geçin</h1>
+                <p class="page-subtitle">Projeleriniz için benimle iletişime geçebilirsiniz</p>
+            </div>
+        </section>
+
+        <!-- İletişim Ana Bölüm -->
+        <section class="contact-main-section">
+            <div class="container">
+                <div class="contact-layout">
+                    <!-- Sol Taraf - İletişim Bilgileri -->
+                    <div class="contact-info-section">
+                        <div class="contact-intro">
+                            <h2>Hadi Konuşalım!</h2>
+                            <p>Projeleriniz, iş birliği teklifleri veya sorularınız için benimle iletişime geçebilirsiniz. Size en kısa sürede geri dönüş yapacağım.</p>
+                        </div>
+
+                        <div class="contact-methods">
+                            <div class="contact-method-card">
+                                <div class="method-icon">📧</div>
+                                <div class="method-details">
+                                    <h3>Email</h3>
+                                    <p>info4972@portfolyo.com</p>
+                                    <a href="mailto:info@portfolyo.com" class="method-link">Email Gönder →</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-method-card">
+                                <div class="method-icon">📱</div>
+                                <div class="method-details">
+                                    <h3>Telefon</h3>
+                                    <p>+90 555 123 49 72</p>
+                                    <a href="tel:+905551234567" class="method-link">Ara →</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-method-card">
+                                <div class="method-icon">📍</div>
+                                <div class="method-details">
+                                    <h3>Konum</h3>
+                                    <p>Batman, Türkiye</p>
+                                    <a href="#" class="method-link">Haritada Göster →</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-method-card">
+                                <div class="method-icon">⏰</div>
+                                <div class="method-details">
+                                    <h3>Çalışma Saatleri</h3>
+                                    <p>Pzt - Cum: 09:00 - 18:00</p>
+                                    <span class="availability-badge">Şu an müsait</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Sosyal Medya -->
+                        <div class="social-contact-section">
+                            <h3>Sosyal Medya</h3>
+                            <div class="social-grid">
+                                <a href="#" class="social-contact-btn linkedin">
+                                    <span class="social-icon-large">💼</span>
+                                    <span class="social-name">LinkedIn</span>
+                                </a>
+                                <a href="#" class="social-contact-btn github">
+                                    <span class="social-icon-large">🐙</span>
+                                    <span class="social-name">GitHub</span>
+                                </a>
+                                <a href="#" class="social-contact-btn twitter">
+                                    <span class="social-icon-large">🐦</span>
+                                    <span class="social-name">Twitter</span>
+                                </a>
+                                <a href="#" class="social-contact-btn instagram">
+                                    <span class="social-icon-large">📷</span>
+                                    <span class="social-name">Instagram</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Hızlı İstatistikler -->
+                        <div class="response-stats">
+                            <div class="stat-item-contact">
+                                <div class="stat-number-contact">< 2h</div>
+                                <div class="stat-label-contact">Ortalama Yanıt Süresi</div>
+                            </div>
+                            <div class="stat-item-contact">
+                                <div class="stat-number-contact">98%</div>
+                                <div class="stat-label-contact">Müşteri Memnuniyeti</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sağ Taraf - İletişim Formu -->
+                    <div class="contact-form-section">
+                        <div class="form-card">
+                            <div class="form-header">
+                                <h2>Mesaj Gönderin</h2>
+                                <p>Formu doldurun, size geri dönüş yapalım</p>
+                            </div>
+
+                            <form class="modern-contact-form" id="contactForm">
+                                <div class="form-row">
+                                    <div class="form-group-modern">
+                                        <label for="name">Ad Soyad *</label>
+                                        <div class="input-wrapper">
+                                            <span class="input-icon">👤</span>
+                                            <input type="text" id="name" name="name" placeholder="Adınız ve soyadınız" required>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group-modern">
+                                        <label for="email">Email *</label>
+                                        <div class="input-wrapper">
+                                            <span class="input-icon">📧</span>
+                                            <input type="email" id="email" name="email" placeholder="ornek@email.com" required>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="form-row">
+                                    <div class="form-group-modern">
+                                        <label for="phone">Telefon</label>
+                                        <div class="input-wrapper">
+                                            <span class="input-icon">📱</span>
+                                            <input type="tel" id="phone" name="phone" placeholder="+90 555 123 45 67">
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group-modern">
+                                        <label for="subject">Konu *</label>
+                                        <div class="input-wrapper">
+                                            <span class="input-icon">📝</span>
+                                            <select id="subject" name="subject" required>
+                                                <option value="">Konu seçin</option>
+                                                <option value="project">Proje Teklifi</option>
+                                                <option value="job">İş Teklifi</option>
+                                                <option value="collaboration">İş Birliği</option>
+                                                <option value="question">Soru</option>
+                                                <option value="other">Diğer</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="form-group-modern">
+                                    <label for="budget">Bütçe Aralığı (Opsiyonel)</label>
+                                    <div class="input-wrapper">
+                                        <span class="input-icon">💰</span>
+                                        <select id="budget" name="budget">
+                                            <option value="">Bütçe seçin</option>
+                                            <option value="1000-5000">1.000₺ - 5.000₺</option>
+                                            <option value="5000-10000">5.000₺ - 10.000₺</option>
+                                            <option value="10000-20000">10.000₺ - 20.000₺</option>
+                                            <option value="20000+">20.000₺+</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div class="form-group-modern">
+                                    <label for="message">Mesajınız *</label>
+                                    <div class="input-wrapper">
+                                        <span class="input-icon">💬</span>
+                                        <textarea id="message" name="message" rows="6" placeholder="Projeniz veya sorunuz hakkında detaylı bilgi verin..." required></textarea>
+                                    </div>
+                                    <div class="char-counter">
+                                        <span id="charCount">0</span> / 500 karakter
+                                    </div>
+                                </div>
+
+                                <div class="form-group-modern">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" id="agree" required>
+                                        <span>KVKK ve Gizlilik Politikasını okudum, kabul ediyorum</span>
+                                    </label>
+                                </div>
+
+                                <button type="submit" class="btn-submit-modern" id="submitBtn">
+                                    <span class="btn-text">Mesajı Gönder</span>
+                                    <span class="btn-icon">📤</span>
+                                </button>
+
+                                <!-- Form Mesajları -->
+                                <div class="form-message success" id="successMessage" style="display: none;">
+                                    <span class="message-icon">✅</span>
+                                    <span>Mesajınız başarıyla gönderildi! En kısa sürede size geri dönüş yapacağım.</span>
+                                </div>
+                                <div class="form-message error" id="errorMessage" style="display: none;">
+                                    <span class="message-icon">❌</span>
+                                    <span>Bir hata oluştu. Lütfen daha sonra tekrar deneyin.</span>
+                                </div>
+                            </form>
+                        </div>
+
+                        <!-- Güven Rozetleri -->
+                        <div class="trust-badges">
+                            <div class="badge-item">
+                                <span class="badge-icon">🔒</span>
+                                <span class="badge-text">SSL Güvenli</span>
+                            </div>
+                            <div class="badge-item">
+                                <span class="badge-icon">⚡</span>
+                                <span class="badge-text">Hızlı Yanıt</span>
+                            </div>
+                            <div class="badge-item">
+                                <span class="badge-icon">🤝</span>
+                                <span class="badge-text">%100 Güvenilir</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SSS Bölümü -->
+        <section class="faq-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Sıkça Sorulan Sorular</h2>
+                    <p>Merak ettiğiniz soruların cevapları</p>
+                </div>
+                <div class="faq-grid">
+                    <div class="faq-item" onclick="toggleFaq(0)">
+                        <div class="faq-question">
+                            <h3>Ne kadar sürede yanıt veriyorsunuz?</h3>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Genellikle 24 saat içinde tüm mesajlara yanıt veriyorum. Acil durumlar için telefon veya email yoluyla daha hızlı ulaşabilirsiniz.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" onclick="toggleFaq(1)">
+                        <div class="faq-question">
+                            <h3>Hangi tür projeler üzerinde çalışıyorsunuz?</h3>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Web uygulamaları, mobil uygulamalar, e-ticaret siteleri, portfolyo siteleri ve özel yazılım projeleri üzerinde çalışıyorum.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" onclick="toggleFaq(2)">
+                        <div class="faq-question">
+                            <h3>Proje fiyatlandırması nasıl yapılıyor?</h3>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Her proje kendine özgüdür. Projenizin kapsamını değerlendirdikten sonra size özel bir teklif sunuyorum.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item" onclick="toggleFaq(3)">
+                        <div class="faq-question">
+                            <h3>Uzaktan çalışma yapıyor musunuz?</h3>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Evet, dünyanın her yerinden müşterilerle uzaktan çalışıyorum. Video konferans ve proje yönetim araçları kullanarak etkili iletişim sağlıyorum.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Harita Bölümü -->
+        <section class="map-section">
+            <div class="container">
+                <div class="map-placeholder">
+                    <div class="map-overlay">
+                        <div class="map-info">
+                            <h3>📍 Batman, Türkiye</h3>
+                            <p>Uzaktan çalışma imkanı ile global projeler</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Alt Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>🚀 Portfolyo</h3>
+                <p>Modern web teknolojileri ile geliştirilmiş profesyonel portfolyo sitesi.</p>
+                <div class="footer-social">
+                    <a href="#" class="social-icon">💼</a>
+                    <a href="#" class="social-icon">📱</a>
+                    <a href="#" class="social-icon">🐦</a>
+                    <a href="#" class="social-icon">📷</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Hızlı Bağlantılar</h3>
+                <ul>
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="hakkimda.html">Hakkımda</a></li>
+                    <li><a href="projeler.html">Projeler</a></li>
+                    <li><a href="iletisim.html">İletişim</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>İletişim</h3>
+                <p>📧 info4972@portfolyo.com</p>
+                <p>📱 +90 555 123 49 72</p>
+                <p>📍 Batman, Türkiye</p>
+            </div>
+            <div class="footer-section">
+                <h3>Bülten</h3>
+                <p>Yeniliklerden haberdar olun</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Email adresiniz" id="newsletterEmail">
+                    <button onclick="subscribeNewsletter()">Abone Ol</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 BİRSEN. Tüm hakları saklıdır.</p>
+            <p>❤️ ile yapıldı</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
